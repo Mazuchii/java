@@ -11,6 +11,10 @@ public class Animal {
         this.age = age;
         this.isMammal = isMammal;
     }
+    public String toString() {
+        return "Family: " + family + ", Name: " + name + ", Age: " + age + ", Mammal: " + isMammal;
+    }
+
 
     public String getFamily() {
         return family;

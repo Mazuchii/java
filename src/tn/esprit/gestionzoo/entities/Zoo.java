@@ -51,8 +51,7 @@ public class Zoo{
         System.out.println("Name: " + this.name + " City: " + this.city + " Nbr Cages: " + this.nbrCages);
     }
     /*public String toString(){
-        System.out.println("Name: " + this.name + " City: " + this.city + " Nbr Cages: " + this.nbrCages);
-        return null;
+       return "Name: " + this.name + " City: " + this.city + " Nbr Cages: " + this.nbrCages;
     }*/
     public boolean addAnimal(Animal animal) {
         if (isZooFull(animal)) {

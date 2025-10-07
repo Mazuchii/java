@@ -1,7 +1,8 @@
 package tn.esprit.gestionzoo.main;
 
-import tn.esprit.gestionzoo.entities.Animal;
-import tn.esprit.gestionzoo.entities.Zoo;
+import tn.esprit.gestionzoo.entities.*;
+
+import java.util.Arrays;
 import java.util.Scanner;
 
 public class ZooManagement {
@@ -34,6 +35,11 @@ public class ZooManagement {
         Animal david = new Animal("David", "David", -20, true);
         Zoo zoo = new Zoo("belvedere", "Tunis", 10);
         Zoo zoo2 = new Zoo("", "Tunis", 10);
+        Aquatic a1 = new Aquatic("fish", "shark",8,false, "sea");
+        Terrestrial t1 = new Terrestrial("mamal", "lion",8,false, 8);
+        Dolphin d1 = new Dolphin("testt", "dol", 10, false, "test", 20);
+        Penguin p1 = new Penguin("penguin", "lion",8,false, "testt",12);
+
 
         zoo.addAnimal(lion);
         zoo.addAnimal(tiger);
@@ -65,5 +71,13 @@ public class ZooManagement {
         } else {
             System.out.println("Le zoo a encore de la place.");
         }*/
+
+        System.out.println(a1.toString());
+        System.out.println(t1.toString());
+        System.out.println(d1.toString());
+        System.out.println(p1.toString());
+        d1.swim();
+        p1.swim();
+        a1.swim();
     }
 }
