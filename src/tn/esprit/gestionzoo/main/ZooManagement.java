@@ -35,10 +35,13 @@ public class ZooManagement {
         Animal david = new Animal("David", "David", -20, true);
         Zoo zoo = new Zoo("belvedere", "Tunis", 10);
         Zoo zoo2 = new Zoo("", "Tunis", 10);
-        Aquatic a1 = new Aquatic("fish", "shark",8,false, "sea");
+        //Aquatic a1 = new Aquatic("fish", "shark",8,false, "sea");
         Terrestrial t1 = new Terrestrial("mamal", "lion",8,false, 8);
         Dolphin d1 = new Dolphin("testt", "dol", 10, false, "test", 20);
         Penguin p1 = new Penguin("penguin", "lion",8,false, "testt",12);
+        //Aquatic a2 = new Aquatic("Fish", "Nemo", 2, false, "ocean");
+        Dolphin d2 = new Dolphin("Dolphin", "Flipper", 5, true, "sea", 25.5f);
+        Penguin p2 = new Penguin("Penguin", "Pingu", 3, false, "antarctica", 30.0f);
 
 
         zoo.addAnimal(lion);
@@ -72,12 +75,18 @@ public class ZooManagement {
             System.out.println("Le zoo a encore de la place.");
         }*/
 
-        System.out.println(a1.toString());
+        //System.out.println(a1.toString());
         System.out.println(t1.toString());
         System.out.println(d1.toString());
         System.out.println(p1.toString());
         d1.swim();
         p1.swim();
-        a1.swim();
+        //a1.swim();
+        //zoo.addAquaticAnimal(a2);
+        zoo.addAquaticAnimal(d2);
+        zoo.addAquaticAnimal(p2);
+        zoo.aquaticSwim();
+        System.out.println("Max penguin depth: " + zoo.maxPenguinSwimmingDepth());
+        zoo.displayNumberofAquaticsByType();
     }
 }
