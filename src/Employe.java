@@ -37,4 +37,15 @@ public class Employe implements Comparable<Employe>{
     public int compareTo(Employe e) {
         return Integer.compare(this.id, e.id);
     }
+    @Override
+    public boolean equals(Object o){
+        if(o == this) return true;
+        if(o == null) return false;
+        if(o instanceof Employe){
+            Employe e = (Employe)o;
+            return this.id == e.id && this.nom.equals(e.nom);
+        }
+        return false;
+    }
+
 }
